@@ -1,194 +1,90 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,10,24&height=180&section=header&text=Fruit%20Guardians&fontSize=42&fontAlignY=28&fontColor=ffffff&animation=fadeIn" width="100%"/>
-</p>
-
-<div align="center">
-  <img src="logi.png" width="150" alt="Fruit Guardians Logo">
-  
-  <div>&nbsp;</div>
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=EA580C&center=true&vCenter=true&width=560&lines=Welcome+to+Fruit+Guardians~;%E8%81%9A%E7%84%A6%E5%AE%89%E5%85%A8%E7%A0%94%E7%A9%B6+%C2%B7+%E6%8E%A2%E7%B4%A2AI%E6%94%BB%E9%98%B2%E6%99%BA%E8%83%BD%E4%BD%93;%E7%94%A8%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5%E5%AE%88%E6%8A%A4%E6%95%B0%E5%AD%97%E4%B8%96%E7%95%8C" alt="Fruit Guardians Typing Slogan"/>
-
-  <div>&nbsp;</div>
-
-  <div>
-    <a href="https://www.hnusec.com"><img src="https://img.shields.io/badge/Official%20Website-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99-8E24AA?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>&emsp;
-    <a href="https://github.com/orgs/Fruit-Guardians/repositories"><img src="https://img.shields.io/badge/Repositories-%E5%BC%80%E6%BA%90%E4%BB%93%E5%BA%93-2E7D32?style=for-the-badge&logo=github&logoColor=white" /></a>&emsp;
-    <a href="https://github.com/orgs/Fruit-Guardians/discussions"><img src="https://img.shields.io/badge/Discussions-%E7%A4%BE%E5%8C%BA%E4%BA%A4%E6%B5%81-1565C0?style=for-the-badge&logo=githubdiscussions&logoColor=white" /></a>&emsp;
-    <a href="https://github.com/Fruit-Guardians/HnuCTF"><img src="https://img.shields.io/badge/HnuCTF-%E7%AB%9E%E8%B5%9B%E4%BD%93%E7%B3%BB-C62828?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
-  </div>
-
-  <div>&nbsp;</div>
-</div>
-
-<h2 align="center"> 🍊 Who We Are? </h2>
-
-<img align="right" width="120" src="logi.png" alt="Fruit Guardians" />
-
-<p><b>Fruit Guardians（果宝特攻）</b> 是由 <b><a href="https://www.hnusec.com">HnuSec</a></b>（海南大学安全团队）发起和维护的网络安全与 AI 攻防开源计划。我们汇聚了一批热爱安全攻防、前沿对抗与智能工程的技术探索者，深耕漏洞挖掘、静态代码分析、二进制逆向与大模型智能体（Security Agent）等领域。我们的宗旨是：<b>将竞赛实战、攻防对抗与学术积累中真正有价值的能力武器化、工程化，沉淀为开箱即用的开源工具与知识体系，赋能每一位安全研究者与学习者。</b></p>
-
-<p><b>Fruit Guardians</b> is a cybersecurity and AI agent open-source initiative founded and maintained by <b><a href="https://www.hnusec.com">HnuSec</a></b>. We bring together passionate security researchers, CTF players, and AI engineers specializing in vulnerability hunting, CodeQL static analysis, binary exploitation, and autonomous security agents. Our mission is: <b>weaponizing real-world offensive-defensive capabilities into high-quality open-source toolkits, safeguarding the digital realm alongside the community.</b></p>
-
-<div>&nbsp;</div>
-
-
-<h2 align="center"> 🔥 Trending · 重点开源项目 </h2>
-
-<p align="center">组织核心沉淀的 AI 攻防智能体、安全审计工具链与逆向工程成果：</p>
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/Fruit-Guardians/ProofBlade"><img src="https://gh-card.dev/repos/Fruit-Guardians/ProofBlade.svg" alt="ProofBlade" /></a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Fruit-Guardians/PureAutoCodeql"><img src="https://gh-card.dev/repos/Fruit-Guardians/PureAutoCodeql.svg" alt="PureAutoCodeql" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/Fruit-Guardians/Api-Finder"><img src="https://gh-card.dev/repos/Fruit-Guardians/Api-Finder.svg" alt="Api-Finder" /></a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Fruit-Guardians/NHDD"><img src="https://gh-card.dev/repos/Fruit-Guardians/NHDD.svg" alt="NHDD" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/Fruit-Guardians/gambling-killchain"><img src="https://gh-card.dev/repos/Fruit-Guardians/gambling-killchain.svg" alt="gambling-killchain" /></a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Fruit-Guardians/codeql-zed"><img src="https://gh-card.dev/repos/Fruit-Guardians/codeql-zed.svg" alt="codeql-zed" /></a>
-    </td>
-  </tr>
-</table>
-
-<div>&nbsp;</div>
-
-<h2 align="center"> 🎓 Training & Growth · 战队培训与成长归档 </h2>
-
-<p align="center">HnuSec 历届新人选拔、实战训练营与技能打卡归档，见证每一位安全研究员的成长轨迹：</p>
-
-<table align="center" width="100%">
-  <thead>
-    <tr>
-      <th width="28%">培训体系 / 仓库</th>
-      <th width="15%">周期阶段</th>
-      <th>主要训练内容与定位</th>
-      <th width="14%">快速直达</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b><a href="https://github.com/Fruit-Guardians/2026-Autumn-Training">2026-Autumn-Training</a></b></td>
-      <td align="center"><code>2026 秋季 (当前)</code></td>
-      <td><b>HnuSec 2026 秋季新人选拔与培训实训体系</b><br>包含攻防基础、Web 安全、逆向工程、智能 Agent 与任务打卡作业提交。</td>
-      <td align="center"><a href="https://github.com/Fruit-Guardians/2026-Autumn-Training"><img src="https://img.shields.io/badge/Enter-%E8%BF%9B%E5%85%A5%E4%BB%93%E5%BA%93-brightgreen?style=flat-square" alt="进入仓库"/></a></td>
-    </tr>
-    <tr>
-      <td><b><a href="https://github.com/Fruit-Guardians/2026-Spring-Training">2026-Spring-Training</a></b></td>
-      <td align="center"><code>2026 春季</code></td>
-      <td><b>2026 春季专项技能强化与进阶训练</b><br>聚焦攻防专项攻坚、二进制/Pwn、实战靶场闯关与中期考核归档。</td>
-      <td align="center"><a href="https://github.com/Fruit-Guardians/2026-Spring-Training"><img src="https://img.shields.io/badge/Archive-%E6%9F%A5%E9%98%85%E5%BD%92%E6%A1%A3-blue?style=flat-square" alt="查阅归档"/></a></td>
-    </tr>
-    <tr>
-      <td><b><a href="https://github.com/Fruit-Guardians/2025-autumn-learning">2025-autumn-learning</a></b></td>
-      <td align="center"><code>2025 秋季</code></td>
-      <td><b>历届基础能力沉淀与学习记录</b><br>收录历届战队成员的新生入门笔记、CTF 题解技巧与实操日志。</td>
-      <td align="center"><a href="https://github.com/Fruit-Guardians/2025-autumn-learning"><img src="https://img.shields.io/badge/Archive-%E6%9F%A5%E9%98%85%E5%BD%92%E6%A1%A3-blue?style=flat-square" alt="查阅归档"/></a></td>
-    </tr>
-  </tbody>
-</table>
-
-<div>&nbsp;</div>
-
-<h2 align="center"> 🔬 Research & Tech Stack · 研究矩阵与技术生态 </h2>
-
-<table align="center" width="100%">
-  <tr>
-    <th width="33.3%" align="center">🛡️ 攻防对抗与漏洞挖掘</th>
-    <th width="33.3%" align="center">🤖 AI × 攻防智能体</th>
-    <th width="33.3%" align="center">🏗️ 武器化与工程基建</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <ul>
-        <li><b>Web 漏洞挖掘</b>：链式利用构造、反序列化、业务逻辑缺陷</li>
-        <li><b>二进制 & Pwn</b>：逆向分析、内存脆弱性、Exploit 编写</li>
-        <li><b>移动端逆向</b>：Android 内存免注入脱壳、ELF/DEX 动态提取</li>
-        <li><b>密码学与取证</b>：密码算法分析、内存镜像分析、流量解密溯源</li>
-      </ul>
-    </td>
-    <td valign="top">
-      <ul>
-        <li><b>Security Multi-Agent</b>：攻防任务自主规划与协同渗透</li>
-        <li><b>CodeQL 规则生成</b>：大模型驱动的代码语义与路径推导</li>
-        <li><b>场景化审计 Skill</b>：特定业务场景杀伤链建模与深度排查</li>
-        <li><b>模型安全防御</b>：提示词注入拦截、Agent 沙箱安全治理</li>
-      </ul>
-    </td>
-    <td valign="top">
-      <ul>
-        <li><b>静态分析插件</b>：Zed / IDE 深度语言服务与语法支持</li>
-        <li><b>资产测绘自动化</b>：前端静态资产与 API 端点深度探测</li>
-        <li><b>CTF 竞技平台</b>：赛事题库沉淀、动态靶标与环境编排</li>
-        <li><b>实训体系沉淀</b>：梯度式新人教程与攻防技能树建设</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <br>
-  <img src="https://skillicons.dev/icons?i=python,ts,rust,c,cpp,docker,linux,git,fastapi,react,vscode&perline=11" alt="Tech Stack Icons" />
-</div>
-
-<div>&nbsp;</div>
-
-<h2 align="center"> 💐 Fruit Guardians Family · 团队与贡献者 💐 </h2>
-
-<div align="center">
-  <p>感谢每一位为 Fruit Guardians 持续投入热爱、创意与代码的伙伴：</p>
-  <br>
-
-[<img src="https://wsrv.nl/?url=github.com/bx33661.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="bx33661" title="bx33661"/>](https://github.com/bx33661)
-[<img src="https://wsrv.nl/?url=github.com/Rxiain.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="Rxiain" title="Rxiain"/>](https://github.com/Rxiain)
-[<img src="https://wsrv.nl/?url=github.com/jujubooom.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="jujubooom" title="jujubooom"/>](https://github.com/jujubooom)
-[<img src="https://wsrv.nl/?url=github.com/unjoke.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="unjoke" title="unjoke"/>](https://github.com/unjoke)
-[<img src="https://wsrv.nl/?url=github.com/iam0range.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="iam0range" title="iam0range"/>](https://github.com/iam0range)
-[<img src="https://wsrv.nl/?url=github.com/jatopos.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="jatopos" title="jatopos"/>](https://github.com/jatopos)
-[<img src="https://wsrv.nl/?url=github.com/mi1n9.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="mi1n9" title="mi1n9"/>](https://github.com/mi1n9)
-[<img src="https://wsrv.nl/?url=github.com/Adonis-315.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="Adonis-315" title="Adonis-315"/>](https://github.com/Adonis-315)
-[<img src="https://wsrv.nl/?url=github.com/bx7f.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="bx7f" title="bx7f"/>](https://github.com/bx7f)
-[<img src="https://wsrv.nl/?url=github.com/chrizsty.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="chrizsty" title="chrizsty"/>](https://github.com/chrizsty)
-[<img src="https://wsrv.nl/?url=github.com/creek-night.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="creek-night" title="creek-night"/>](https://github.com/creek-night)
-[<img src="https://wsrv.nl/?url=github.com/FloatingRaft.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="FloatingRaft" title="FloatingRaft"/>](https://github.com/FloatingRaft)
-[<img src="https://wsrv.nl/?url=github.com/icent-f.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="icent-f" title="icent-f"/>](https://github.com/icent-f)
-[<img src="https://wsrv.nl/?url=github.com/Lamb-fish.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="Lamb-fish" title="Lamb-fish"/>](https://github.com/Lamb-fish)
-[<img src="https://wsrv.nl/?url=github.com/lamp33661.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="lamp33661" title="lamp33661"/>](https://github.com/lamp33661)
-[<img src="https://wsrv.nl/?url=github.com/Lu0m0.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="Lu0m0" title="Lu0m0"/>](https://github.com/Lu0m0)
-[<img src="https://wsrv.nl/?url=github.com/mansujiaosheng.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="mansujiaosheng" title="mansujiaosheng"/>](https://github.com/mansujiaosheng)
-[<img src="https://wsrv.nl/?url=github.com/pwn-cinco.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="pwn-cinco" title="pwn-cinco"/>](https://github.com/pwn-cinco)
-[<img src="https://wsrv.nl/?url=github.com/Q1uJu.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="Q1uJu" title="Q1uJu"/>](https://github.com/Q1uJu)
-[<img src="https://wsrv.nl/?url=github.com/qinglove777.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="qinglove777" title="qinglove777"/>](https://github.com/qinglove777)
-[<img src="https://wsrv.nl/?url=github.com/taixu1440.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="taixu1440" title="taixu1440"/>](https://github.com/taixu1440)
-[<img src="https://wsrv.nl/?url=github.com/uaooo.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="uaooo" title="uaooo"/>](https://github.com/uaooo)
-[<img src="https://wsrv.nl/?url=github.com/weixiao33661.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="weixiao33661" title="weixiao33661"/>](https://github.com/weixiao33661)
-[<img src="https://wsrv.nl/?url=github.com/Yoroll-11.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="Yoroll-11" title="Yoroll-11"/>](https://github.com/Yoroll-11)
-[<img src="https://wsrv.nl/?url=github.com/zel0wisp.png?w=64&h=64&mask=circle&fit=cover&maxage=1w" width="48" height="48" alt="zel0wisp" title="zel0wisp"/>](https://github.com/zel0wisp)
-
-</div>
-
-<div>&nbsp;</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <img src="assets/hero-light.svg" width="100%" alt="Fruit Guardians — HnuSec Open-Source Security Organization" />
+</picture>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,10,24&height=100&section=footer" width="100%"/>
+  <a href="https://www.hnusec.com">Website</a> &nbsp;·&nbsp;
+  <a href="https://github.com/orgs/Fruit-Guardians/repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="https://github.com/orgs/Fruit-Guardians/discussions">Discussions</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Fruit-Guardians/HnuCTF">HnuCTF</a>
 </p>
 
-<div align="center">
-  <strong>Fruit Guardians · 用开源工具沉淀攻防能力，用智能工程守护数字世界</strong>
-  <br><br>
-  <sub>🌐 官方主页 <a href="https://www.hnusec.com">hnusec.com</a> &nbsp;|&nbsp; 💬 社区讨论 <a href="https://github.com/orgs/Fruit-Guardians/discussions">Discussions</a> &nbsp;|&nbsp; 📦 开源项目 <a href="https://github.com/orgs/Fruit-Guardians/repositories">Repositories</a></sub>
-  <br>
-  <sub>一起见证星辰大海 ✨</sub>
-</div>
+<p align="center">
+  由 <a href="https://www.hnusec.com"><b>HnuSec</b></a>（海南大学安全团队）维护的开源网络安全组织，将实战攻防与 AI 工程沉淀为开箱即用的工具与训练体系。
+</p>
+
+---
+
+### Featured Projects
+
+<p align="center">
+  <a href="https://github.com/Fruit-Guardians/Fruit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/fruit-dark.svg" /><img src="assets/cards/fruit-light.svg" width="48%" alt="Fruit" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Fruit-Guardians/pinwhy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pinwhy-dark.svg" /><img src="assets/cards/pinwhy-light.svg" width="48%" alt="pinwhy" /></picture></a>
+  <br/>
+  <a href="https://github.com/Fruit-Guardians/ProofBlade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/proofblade-dark.svg" /><img src="assets/cards/proofblade-light.svg" width="48%" alt="ProofBlade" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Fruit-Guardians/NHDD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nhdd-dark.svg" /><img src="assets/cards/nhdd-light.svg" width="48%" alt="NHDD" /></picture></a>
+</p>
+
+<details>
+  <summary><b>More Projects</b>（8 个工具与研究仓库）</summary>
+  <br/>
+
+| 仓库 | 语言 | 简介 |
+| :--- | :---: | :--- |
+| [**Hnuhound**](https://github.com/Fruit-Guardians/Hnuhound) | `Python` | 零依赖、六学科数学驱动的多语言静态代码预处理工具 |
+| [**AutoVul**](https://github.com/Fruit-Guardians/AutoVul) | `TypeScript` | 宿主无关的确定性漏洞研究引擎（CodeQL V2） |
+| [**Izrail**](https://github.com/Fruit-Guardians/Izrail) | `Python` | 竞赛向多 Worker 渗透测试运行时（LangGraph + OpenCode） |
+| [**gambling-killchain**](https://github.com/Fruit-Guardians/gambling-killchain) | `Python` | 证据驱动的涉赌平台安全审计 Skill |
+| [**codeql-zed**](https://github.com/Fruit-Guardians/codeql-zed) | `Python` | Zed 编辑器 CodeQL 语言服务与高亮插件 |
+| [**Qbar**](https://github.com/Fruit-Guardians/Qbar) | `TypeScript` | DevTools 内轻量 HTTP 请求重放工作台 |
+| [**HnuCTF**](https://github.com/Fruit-Guardians/HnuCTF) | `TypeScript` | 竞赛平台与题目环境沉淀 |
+| [**shixun**](https://github.com/Fruit-Guardians/shixun) | `TypeScript` | 每日技术观察与漏洞信源归档站点 |
+
+</details>
+
+---
+
+### Training
+
+| 仓库 | 状态 | 内容 |
+| :--- | :---: | :--- |
+| [**2026-Autumn-Training**](https://github.com/Fruit-Guardians/2026-Autumn-Training) | `Active` | 2026 秋季新人选拔、Web/逆向/Agent 实训与提交 |
+| [**2026-Spring-Training**](https://github.com/Fruit-Guardians/2026-Spring-Training) | `Archive` | 2026 春季专项强化、二进制/Pwn 进阶训练归档 |
+| [**2025-autumn-learning**](https://github.com/Fruit-Guardians/2025-autumn-learning) | `Archive` | 历届新生入门笔记与 CTF 学习记录 |
+
+---
+
+### Contributors
+
+<p align="center">
+  <a href="https://github.com/bx33661" title="bx33661"><img src="https://github.com/bx33661.png?size=96" width="42" height="42" alt="bx33661" /></a>
+  <a href="https://github.com/Rxiain" title="Rxiain"><img src="https://github.com/Rxiain.png?size=96" width="42" height="42" alt="Rxiain" /></a>
+  <a href="https://github.com/jujubooom" title="jujubooom"><img src="https://github.com/jujubooom.png?size=96" width="42" height="42" alt="jujubooom" /></a>
+  <a href="https://github.com/unjoke" title="unjoke"><img src="https://github.com/unjoke.png?size=96" width="42" height="42" alt="unjoke" /></a>
+  <a href="https://github.com/iam0range" title="iam0range"><img src="https://github.com/iam0range.png?size=96" width="42" height="42" alt="iam0range" /></a>
+  <a href="https://github.com/jatopos" title="jatopos"><img src="https://github.com/jatopos.png?size=96" width="42" height="42" alt="jatopos" /></a>
+  <a href="https://github.com/mi1n9" title="mi1n9"><img src="https://github.com/mi1n9.png?size=96" width="42" height="42" alt="mi1n9" /></a>
+  <a href="https://github.com/Adonis-315" title="Adonis-315"><img src="https://github.com/Adonis-315.png?size=96" width="42" height="42" alt="Adonis-315" /></a>
+  <a href="https://github.com/bx7f" title="bx7f"><img src="https://github.com/bx7f.png?size=96" width="42" height="42" alt="bx7f" /></a>
+  <a href="https://github.com/chrizsty" title="chrizsty"><img src="https://github.com/chrizsty.png?size=96" width="42" height="42" alt="chrizsty" /></a>
+  <a href="https://github.com/creek-night" title="creek-night"><img src="https://github.com/creek-night.png?size=96" width="42" height="42" alt="creek-night" /></a>
+  <a href="https://github.com/FloatingRaft" title="FloatingRaft"><img src="https://github.com/FloatingRaft.png?size=96" width="42" height="42" alt="FloatingRaft" /></a>
+  <a href="https://github.com/icent-f" title="icent-f"><img src="https://github.com/icent-f.png?size=96" width="42" height="42" alt="icent-f" /></a>
+  <a href="https://github.com/Lamb-fish" title="Lamb-fish"><img src="https://github.com/Lamb-fish.png?size=96" width="42" height="42" alt="Lamb-fish" /></a>
+  <a href="https://github.com/lamp33661" title="lamp33661"><img src="https://github.com/lamp33661.png?size=96" width="42" height="42" alt="lamp33661" /></a>
+  <a href="https://github.com/Lu0m0" title="Lu0m0"><img src="https://github.com/Lu0m0.png?size=96" width="42" height="42" alt="Lu0m0" /></a>
+  <a href="https://github.com/mansujiaosheng" title="mansujiaosheng"><img src="https://github.com/mansujiaosheng.png?size=96" width="42" height="42" alt="mansujiaosheng" /></a>
+  <a href="https://github.com/pwn-cinco" title="pwn-cinco"><img src="https://github.com/pwn-cinco.png?size=96" width="42" height="42" alt="pwn-cinco" /></a>
+  <a href="https://github.com/Q1uJu" title="Q1uJu"><img src="https://github.com/Q1uJu.png?size=96" width="42" height="42" alt="Q1uJu" /></a>
+  <a href="https://github.com/qinglove777" title="qinglove777"><img src="https://github.com/qinglove777.png?size=96" width="42" height="42" alt="qinglove777" /></a>
+  <a href="https://github.com/taixu1440" title="taixu1440"><img src="https://github.com/taixu1440.png?size=96" width="42" height="42" alt="taixu1440" /></a>
+  <a href="https://github.com/uaooo" title="uaooo"><img src="https://github.com/uaooo.png?size=96" width="42" height="42" alt="uaooo" /></a>
+  <a href="https://github.com/weixiao33661" title="weixiao33661"><img src="https://github.com/weixiao33661.png?size=96" width="42" height="42" alt="weixiao33661" /></a>
+  <a href="https://github.com/Yoroll-11" title="Yoroll-11"><img src="https://github.com/Yoroll-11.png?size=96" width="42" height="42" alt="Yoroll-11" /></a>
+  <a href="https://github.com/zel0wisp" title="zel0wisp"><img src="https://github.com/zel0wisp.png?size=96" width="42" height="42" alt="zel0wisp" /></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <sub>Fruit Guardians · <a href="https://www.hnusec.com">HnuSec</a> · <a href="mailto:HnuSec@yeah.net">HnuSec@yeah.net</a></sub>
+</p>
